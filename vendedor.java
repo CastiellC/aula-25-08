@@ -1,11 +1,14 @@
-public class vendedor extends Funcionarios{
-    private static double ComissaoFixa = 500.00;
-    
-    public vendedor(String nome, double salarioBase) {
-    super(nome, salarioBase);
+public class vendedor extends Funcionario {
+    private Double comissao; // percentual de comissão, ex.: 0.05 para 5%
+
+    public vendedor(String nome, Double salarioBase, Double comissao) {
+        super(nome, salarioBase);
+        this.comissao = 1.1;
     }
+
     @Override
-    public double calcularPagamento() {
-        return getsalarioBase() + ComissaoFixa;
+    public Double CalcularPagamento() {
+        // Pagamento: salário base + bônus
+        return getSalarioBase() + comissao;
     }
 }

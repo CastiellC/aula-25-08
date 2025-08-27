@@ -1,9 +1,14 @@
-public class gerente extends Funcionarios {
-    public gerente(String nome, double salarioBase){
-        super(nome, salarioBase);
+public class gerente extends Funcionario {
+    private Double bonus; // bônus adicional, pode ser 0.0
+
+    public gerente(String Nome, Double salarioBase, Double bonus) {
+        super(Nome, salarioBase);
+        this.bonus = 1.20;
     }
+
     @Override
-    public double calcularPagamento(){
-        return getsalarioBase() * 1.20;
+    public Double CalcularPagamento() {
+        // Pagamento: salário base + bônus
+        return getSalarioBase() + bonus;
     }
 }

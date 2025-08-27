@@ -1,18 +1,23 @@
-class Funcionarios{
+class Funcionario {
     private String nome;
-    private double salarioBase;
-    
-    public Funcionarios(String nome, double salarioBase){
-this.nome = nome;
-this.salarioBase = salarioBase;
+    private Double SalarioBase;
+
+    public Funcionario (String nome, Double SalarioBase){
+        this.nome = nome;
+        this.SalarioBase = SalarioBase;
+    }
+
+    public Double CalcularPagamento() {
+        return SalarioBase;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public Double getSalarioBase() {
+        return SalarioBase;
+    }
 }
-public double calcularPagamento(){
-    return salarioBase;
-}
-public String getNome(){
-    return nome;
-}
-public double getsalarioBase(){
-    return salarioBase;
-}
-}
+
+ 
